@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Top and bottom simple boxes */
+    .top-box, .bottom-box {
+      width: 400px;
+      margin: 20px auto;
+      background: #ffffff;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    /* Form container */
+    .form-container {
+      max-width: 800px;
+      background: #ffffff;
+      margin: auto;
+      padding: 21px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 11px rgba(0,0,0,0.15);
+    }
+
+    .form-header {
+      background: #a445b2;
+      color: #fff;
+      padding: 12px;
+      border-radius: 6px;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .row label {
+      flex: 1;
+      font-weight: bold;
+      font-size: 12px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 9px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 2px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    .checkbox-group, .radio-group {
+      display: flex;
+      gap: 15px;
+      margin-top: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      background: #ffffff;
+    }
+
+    table, th, td {
+      border: 1px solid #cccccc;
+    }
+
+    th, td {
+      padding: 7px;
+      text-align: center;
+    }
+
+    .buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .buttons input {
+      padding: 10px 20px;
+      margin: 0 5px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .buttons .reset {
+      background: #ccc;
+      color: black;
+    }
+
+    .buttons .submit {
+      background: #a445b2;
+      color: white;
+    }
+    .hobbies,.courses{
+      display: flex;
+      flex-wrap: wrap;
+      gap:15px:
+    }
+    .qualification-table{
+    width:100%
+    border-collapse:collapse;
+    margin-top:10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Heading -->
+  <div class="top-box">Modern Registration Form</div>
+
+  <!-- Main Form Box -->
+  <div class="form-container">
+    <div class="form-header">Student Registration Form</div>
+    <form>
+      
+      <!-- Name Section -->
+      <div class="row">
+        <label>
+          First Name
+          <input type="text" placeholder="Enter first name">
+        </label>
+        <label>
+          Last Name
+          <input type="text" placeholder="Enter last name">
+        </label>
+      </div>
+
+      <!-- Date of Birth Section -->
+      <div class="row">
+        <label>
+          Day
+          <select>
+            <option>Day</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+        </label>
+        <label>
+          Month
+          <select>
+            <option>Month</option>
+            <option>January</option>
+            <option>February</option>
+            <option>March</option>
+            <option>April</option>
+            <option>May</option>
+            <option>June</option>
+
+
+          </select>
+        </label>
+        <label>
+          Year
+          <select>
+            <option>Year</option>
+            <option>2000</option>
+            <option>2001</option>
+            <option>2002</option>
+            <option>2003</option>
+            <option>2004</option>
+            <option>2005</option>
+            <option>2006</option>
+            <option>2007</option>
+            <option>2008</option>
+            <option>2009</option>
+            <option>20010</option>
+
+
+         </select>
+        </label>
+      </div>
+
+      <!-- Contact Information Section -->
+      <div class="row">
+        <label>
+          Email ID
+          <input type="email" placeholder="Enter email">
+        </label>
+        <label>
+          Mobile Number
+          <input type="text" placeholder="Enter mobile number">
+        </label>
+      </div>
+
+      <!-- Gender Section -->
+      <div class="row">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender"> Male</label>
+          <label><input type="radio" name="gender"> Female</label>
+        </div>
+      </div>
+
+      <!-- Address Section -->
+      <div class="row">
+        <label style="flex: 1;">
+          Address
+          <textarea rows="2" placeholder="Enter your full address"></textarea>
+        </label>
+      </div>
+
+      <!-- City / PIN / State Section -->
+      <div class="row">
+        <label>
+          City
+          <input type="text" placeholder="Enter city">
+        </label>
+        <label>
+          PIN Code
+          <input type="text" placeholder="Enter PIN">
+        </label>
+        <label>
+          State
+          <input type="text" placeholder="Enter state">
+        </label>
+      </div>
+
+      <!-- Country Section -->
+      <div class="row">
+        <label style="flex: 1;">
+          Country
+          <select>
+            <option>Select country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Canada</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- Hobbies Section -->
+      <div class="row">
+        <label>Hobbies</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox"> Drawing</label>
+          <label><input type="checkbox"> Singing</label>
+          <label><input type="checkbox"> Dancing</label>
+          <label><input type="checkbox"> Others</label>
+        </div>
+      </div>
+
+      <!-- Qualification Section -->
+      <div class="row"><label>Qualification</label></div>
+      <table>
+        <tr>
+          <th>Sr. No.</th>
+          <th>Examination</th>
+          <th>Board</th>
+          <th>Percentage</th>
+          <th>Year</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Class X</td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Class XII</td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Graduation</td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Masters</td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+        </tr>
+      </table>
+
+      <!-- Courses Section -->
+      <div class="row">
+        <label>Courses Applied For</label>
+        <div class="radio-group">
+          <label><input type="radio" name="course"> BCA</label>
+          <label><input type="radio" name="course"> B.Com</label>
+          <label><input type="radio" name="course"> B.Sc</label>
+          <label><input type="radio" name="course"> B.A</label>
+        </div>
+      </div>
+
+      <!-- Buttons Section -->
+      <div class="buttons">
+        <input type="reset" value="Reset" class="reset">
+        <input type="submit" value="Submit" class="submit">
+      </div>
+    </form>
+  </div>
+
+  <!-- Bottom Heading -->
+  <div class="bottom-box">Professional Registration Form</div>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timeline Project</title>
+</head>
+<body>
+  <div class="timeline">
+    <div class="timeline-container">
+      <div class="timeline-item">
+        <h3>1982</h3>
+        <p>Started as Medical Representative at Bevit Pharmaceuticals.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>1987</h3>
+        <p>Promoted to Area Manager, expanded Karnataka operations.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>1994</h3>
+        <p>Became Regional Manager, led 25-member team.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>1998</h3>
+        <p>Assigned Maharashtra region for business expansion.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CSS niche likha hai -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #111; /* black bg jaisa screenshot me hai */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .timeline {
+      background: #fff;
+      padding: 40px 20px;
+      border-radius: 6px;
+      width: 90%;
+      max-width: 1000px;
+      position: relative;
+    }
+
+    /* Upar wali line */
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 50px;
+      left: 40px;
+      right: 40px;
+      height: 4px;
+      background: linear-gradient(to right, #26c6da, #0288d1);
+    }
+
+    .timeline-container {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+
+    .timeline-item {
+      text-align: center;
+      width: 22%;
+      position: relative;
+    }
+
+    /* Dot */
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      top: -38px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 14px;
+      background: #0288d1;
+      border-radius: 50%;
+    }
+
+    /* Year */
+    .timeline-item h3 {
+      color: #0288d1;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    /* Text */
+    .timeline-item p {
+      font-size: 14px;
+      color: #333;
+      line-height: 1.4em;
+    }
+  </style>
+</body>
+</html>
