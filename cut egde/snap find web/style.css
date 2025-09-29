@@ -1,0 +1,177 @@
+General Reset  {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+
+.hero {
+  background: #eef1ff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.hero p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 25px auto;
+  color: #555;
+}
+
+
+.signup-form {
+  margin-top: 20px;
+}
+
+.signup-form input {
+  display: block;
+  width: 250px;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  outline: none;
+}
+
+.signup-form button {
+  background: #4a6cf7;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-form button:hover {
+  background: #354bd4;
+}
+
+.leaderboard {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.leaderboard img {
+  max-width: 100%;
+  height: auto;
+}
+
+.freelancers {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.freelancers h2 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.freelancers p {
+  max-width: 700px;
+  margin: auto;
+  color: #555;
+}
+.steps {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.steps img {
+  max-width: 80%;
+  height: auto;
+  margin-top: 15px;
+}
+
+.featured-jobs {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.job-list {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.job-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  margin: 10px;
+  width: 250px;
+  text-align: center;
+}
+
+.job-card img {
+  max-width: 100%;
+  border-radius:8px;
+}
+
+.banner {
+  padding: 50px 20px;
+  text-align: center;
+  background: #f1f6ff;
+}
+
+.banner h2 {
+  margin-bottom: 10px;
+}
+
+.banner p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  color: #555;
+}
+
+.banner img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+
+.community {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.community img {
+  max-width: 200px;
+  border-radius: 50%;
+  margin-top: 15px;
+}
+
+
+.company-logos {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.company-logos img {
+  max-width: 100%;
+  margin-top: 15px;
+}
+
+.footer-content {
+  background: #222;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-content img {
+  max-width: 600px;
+}
